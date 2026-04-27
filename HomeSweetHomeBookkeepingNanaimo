@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Home Sweet Home Bookkeeping - Professional, reliable bookkeeping services for small businesses and individuals in Nanaimo and surrounding communities. In business since 1999 with Lyndsey Cameron.">
+    <title>Home Sweet Home Bookkeeping | Nanaimo, BC</title>
+    <style>
+        :root {
+            --primary: #4a7043;
+            --accent: #6b8e5f;
+            --light: #f9f5f0;
+            --dark: #333;
+        }
+        body { 
+            font-family: 'Segoe UI', Arial, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background-color: var(--light); 
+            color: var(--dark); 
+            line-height: 1.6;
+        }
+        header { 
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://picsum.photos/id/1015/2000/1200') center/cover no-repeat; 
+            color: white; 
+            text-align: center; 
+            padding: 100px 20px 80px; 
+        }
+        header h1 { 
+            font-size: 2.8em; 
+            margin: 0 0 10px; 
+        }
+        header p { 
+            font-size: 1.3em; 
+            max-width: 700px; 
+            margin: 0 auto; 
+        }
+        nav { 
+            background-color: var(--primary); 
+            padding: 15px; 
+            text-align: center; 
+            position: sticky; 
+            top: 0; 
+            z-index: 100; 
+        }
+        nav a { 
+            color: white; 
+            margin: 0 20px; 
+            text-decoration: none; 
+            font-weight: 600; 
+        }
+        nav a:hover { text-decoration: underline; }
+        section { 
+            padding: 60px 20px; 
+            max-width: 1100px; 
+            margin: 0 auto; 
+        }
+        .about, .services { 
+            background: white; 
+            border-radius: 12px; 
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08); 
+            padding: 40px; 
+            margin-bottom: 40px; 
+        }
+        h2 { 
+            color: var(--primary); 
+            border-bottom: 3px solid var(--accent); 
+            padding-bottom: 10px; 
+        }
+        ul { 
+            list-style: none; 
+            padding: 0; 
+        }
+        ul li { 
+            margin: 18px 0; 
+            padding-left: 30px; 
+            position: relative; 
+        }
+        ul li:before { 
+            content: "✓"; 
+            color: var(--accent); 
+            font-weight: bold; 
+            position: absolute; 
+            left: 0; 
+        }
+        .contact { 
+            background: var(--primary); 
+            color: white; 
+            text-align: center; 
+            border-radius: 12px; 
+        }
+        .contact a { 
+            color: #ffd700; 
+            text-decoration: none; 
+        }
+        footer { 
+            text-align: center; 
+            padding: 30px; 
+            background: var(--dark); 
+            color: white; 
+            font-size: 0.95em; 
+        }
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.2em; }
+            nav a { margin: 0 10px; font-size: 0.95em; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Home Sweet Home Bookkeeping</h1>
+        <p>Professional bookkeeping services in Nanaimo, BC</p>
+        <p>Helping local small businesses and families organize their finances with care and peace of mind — so you can focus on what matters most at home.</p>
+    </header>
+
+    <nav>
+        <a href="#about">About Lyndsey</a>
+        <a href="#services">Services</a>
+        <a href="#why-us">Why Choose Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about" class="about">
+        <h2>About Lyndsey Cameron</h2>
+        <p>Hi, I'm Lyndsey Cameron, a dedicated bookkeeper based right here in Nanaimo, British Columbia. With over 27 years of experience, Home Sweet Home Bookkeeping has been proudly serving Nanaimo and surrounding communities on Vancouver Island since 1999.</p>
+        <p>I understand the unique financial needs of local small businesses and families. I created this service to deliver accurate, reliable, and stress-free financial support with a warm, personal approach. I treat every client's books like my own — ensuring everything stays organized, compliant with CRA requirements, and up-to-date. Whether you're a sole proprietor, small business owner, or need help with personal finances, I'm here to simplify the numbers so you can enjoy more time building your life and home in beautiful Nanaimo.</p>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Our Bookkeeping Services</h2>
+        <ul>
+            <li>Monthly bookkeeping and bank reconciliations</li>
+            <li>Accounts payable and receivable management</li>
+            <li>Payroll processing and remittances</li>
+            <li>Financial reporting and budgeting support</li>
+            <li>QuickBooks, Xero, or Wave setup and training</li>
+            <li>Year-end preparation and support for tax filings</li>
+            <li>Small business and personal financial organization</li>
+        </ul>
+        <p><strong>Tailored for Nanaimo and surrounding communities:</strong> From local retail and trades to home-based services and non-profits, I provide flexible, affordable solutions backed by over 27 years of local expertise.</p>
+    </section>
+
+    <section id="why-us">
+        <h2>Why Choose Home Sweet Home Bookkeeping?</h2>
+        <p>In a busy world, finances shouldn't add stress. With deep local roots and more than 27 years in business since 1999, I offer:</p>
+        <ul>
+            <li>Personalized, one-on-one service with a true Nanaimo touch</li>
+            <li>Transparent pricing with no hidden fees</li>
+            <li>Accurate, timely work to keep you fully CRA-compliant</li>
+            <li>Focus on small businesses and individuals who want real peace of mind</li>
+            <li>Help you reclaim time for family, growth, and enjoying life on Vancouver Island</li>
+        </ul>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Get In Touch Today</h2>
+        <p>Ready to simplify your bookkeeping? Let's create a plan that works for you and your business.</p>
+        <p><strong>Email:</strong> <a href="mailto:homesweethomebookkeeping@yahoo.com">homesweethomebookkeeping@yahoo.com</a></p>
+        <p><strong>Phone:</strong> <a href="tel:2509370241">(250) 937-0241</a></p>
+        <p><strong>Location:</strong> Serving Nanaimo and surrounding Vancouver Island communities, BC — in business since 1999 (over 27 years of local experience)</p>
+        <p>I typically respond within one business day.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Home Sweet Home Bookkeeping • Lyndsey Cameron • Nanaimo, British Columbia</p>
+        <p>Proudly serving small businesses and families in Nanaimo and surrounding communities since 1999 (over 27 years). All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
